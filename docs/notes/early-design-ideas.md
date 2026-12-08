@@ -1,7 +1,10 @@
-# research.shengyen.org — design
+# Early design ideas — PARKING LOT, NOT A DESIGN
 
-*See also: `vision.md` (missions, principles) and `sources.md` (source tiers and
-evidence assessment), both of which take precedence over this file.*
+> **Demoted 2026-12-08 (owner): drafted too early, lacks focus.** These are ideas carried
+> over from a draft written for a different product (`agent-demo`, 2026-11-19), before the
+> missions and source rules existed. Nothing here is decided. Mine it for ideas once a
+> focus is chosen; do not read it as the plan. Current focus: **tracing** (`../vision.md`).
+
 
 *Drafted 2026-12-08. Status: **PROPOSAL** — nothing is built. Carried over from a
 design first drafted inside `chiweic/agent-demo` (2026-11-19) and re-scoped for a
@@ -111,7 +114,7 @@ Separating *finding* from *writing* makes every later check mechanical, keeps sy
 over a compact ledger, and gives the researcher the audit trail.
 
 ### Assess
-Governed by **`sources.md`** (tiers, holding, voice, claim status) — that file wins where
+Governed by **`../sources.md`** (tiers, holding, voice, claim status) — that file wins where
 this one disagrees.
 
 - **Quote gate** (no LLM): every 「」 quote must be a substring of a ledger passage after

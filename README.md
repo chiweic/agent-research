@@ -8,7 +8,8 @@ and CBETA.
 
 1. [`docs/vision.md`](docs/vision.md) — missions, principles (draft)
 2. [`docs/sources.md`](docs/sources.md) — source tiers and evidence assessment (draft)
-3. [`docs/design.md`](docs/design.md) — system design (proposal)
+
+Current focus: **tracing (溯源)**. `docs/notes/` holds parked ideas, not decisions.
 
 Separate from ask.shengyen.org (問問聖嚴師父, repo `chiweic/agent-demo`) by intent:
 different audience, different deployment. Shared infrastructure (MCP servers, Milvus,

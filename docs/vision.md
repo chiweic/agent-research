@@ -3,6 +3,13 @@
 *Draft 2026-12-08. Missions are the owner's own (agreed in discussion 2026-12-08);
 the vision is a draft not yet chosen. Change this file by decision, and date the change.*
 
+## Current focus (owner, 2026-12-08)
+
+**Tracing (溯源) first** — mission 3's first half: from 聖嚴法師's own text, find the
+scripture and earlier masters' writing it draws on. Comparison (對照) and golden answers
+come after. No system design until the tracing work has been defined and tried on real
+material.
+
 ## Missions (owner, 2026-12-08)
 
 1. **服務深入修學與研究的人。**

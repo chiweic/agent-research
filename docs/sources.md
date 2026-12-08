@@ -1,7 +1,7 @@
 # Sources: tiers, holding, voice, and evidence assessment — DRAFT
 
 *Draft 2026-12-08, from owner decisions in discussion that day. Every rule here is a
-constraint on what the system may claim; the design (`design.md`) implements them.*
+constraint on what the system may claim; any future design must implement them.*
 
 ## 1. Three labels on every piece of evidence
 
