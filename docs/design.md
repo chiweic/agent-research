@@ -1,5 +1,8 @@
 # research.shengyen.org — design
 
+*See also: `vision.md` (missions, principles) and `sources.md` (source tiers and
+evidence assessment), both of which take precedence over this file.*
+
 *Drafted 2026-12-08. Status: **PROPOSAL** — nothing is built. Carried over from a
 design first drafted inside `chiweic/agent-demo` (2026-11-19) and re-scoped for a
 separate audience and a separate repo. Numbers marked **(estimate)** are not measured;
@@ -75,7 +78,8 @@ fleet, its cells, its `DEEP_AGENTS_SOURCES`, or its analytics.
  ③ RESEARCH ───► one researcher per section, bounded parallel; writes the
    │               EVIDENCE LEDGER only, never prose
    ▼
- ④ VERIFY ─────► quote gate (mechanical) + entailment gate (cheap model)
+ ④ ASSESS ─────► hard rules (code) → model assessment → claim status
+   │               + quote gate + entailment gate   (sources.md §3–4)
    ▼
  ⑤ SYNTHESISE ─► sections from the ledger only, each SHOWN AS IT FINISHES;
    │               then 綜合 and 「文獻未見之處」
@@ -90,21 +94,26 @@ class Evidence(BaseModel):
     id: str                    # cited as [E12]
     section: str
     source: Literal["ddc", "media", "ddm", "cbeta"]
-    tier: Literal["grounds", "guide", "canon"]
+    tier: Literal["A", "B", "C"]          # closeness to the master — sources.md §2
+    holding: Literal["full_text", "reference_only"]
+    voice: str                 # who is speaking — sources.md §1
+    status: str | None         # 確證/有據/待查/存疑/矛盾 after assessment — sources.md §4
     retrieval: Literal["vector", "lexical"]   # which index found it (§4)
     work: str                  # 《正信的佛教》, talk title, 《大般若經》…
     locator: str               # CBETA T/X ref, 全集 edition+page, talk timestamp
     date: str | None           # of the work/talk — term tracing needs it
     source_url: str
     passage: str               # verbatim, untruncated
-    speaker: str | None        # who is SAYING it
     claim: str
 ```
 
 Separating *finding* from *writing* makes every later check mechanical, keeps synthesis
 over a compact ledger, and gives the researcher the audit trail.
 
-### Verify
+### Assess
+Governed by **`sources.md`** (tiers, holding, voice, claim status) — that file wins where
+this one disagrees.
+
 - **Quote gate** (no LLM): every 「」 quote must be a substring of a ledger passage after
   normalisation; a miss is dropped and paraphrased with its citation — never repaired.
 - **Entailment gate**: does `[E12]` support the sentence citing it? Unsupported → re-cite
