@@ -4,7 +4,7 @@ url: https://agama.buddhason.org/
 operator: 莊春江 (individual)
 tier_proposed: B      # proposal only — voice 莊春江 for translation/notes; canon text itself is the Āgamas/Nikāyas
 holding: none
-rights: ""            # no rights statement found on the pages read
+rights: ""            # none found on the site; DILAbot lists it as CC BY-NC-SA 4.0 (2nd-hand)
 access: [web]
 formats: [HTML]
 citation_scheme: "雜阿含 N 經 — with Taishō (大正本), 正聞本 and 佛光本 numbering; Pāli as SN.22.12 etc."
@@ -39,6 +39,10 @@ Its stated method: 「從雜阿含第1經開始，以南北傳經文比對方式
 ## Rights
 No 版權 / 授權 statement found on the home page, the 理念 page, the SA index or an SA
 sutra page `[site 2026-12-08]`.
+
+DILAbot's tools page lists this collection as **CC BY-NC-SA 4.0**
+`[2nd-hand: dilabot.dila.edu.tw/tools 2026-12-08]`. Not confirmed on the site itself.
+Find where 莊春江 states it before relying on it.
 
 ## Relevance to our missions
 High for tracing. When 聖嚴法師 cites an 阿含 sutra, this site gives:
