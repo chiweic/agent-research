@@ -4,7 +4,7 @@
 (`sources.md`). **No tier is assigned here** — the owner defines them. Facts are quoted
 from where they were read; nothing here was verified against the running services.*
 
-Three places this was read from:
+Places this was read from:
 - **ours** — `chiweic/agent-demo` docs (`docs/ddc_mcp_review.md`,
   `docs/mcp_fleet_review/0{1,3,4}_*.md`, `docs/about_notices_surface.md`,
   `docs/fleet_plan.md`, `CLAUDE.md`), describing the MCP servers we run.
@@ -134,7 +134,48 @@ Two notes:
 
 ---
 
-## 4. For the owner to decide
+## 4. Outside Taiwan — web search (2026-12-08), second-hand, verify each
+
+### 4.1 聖嚴法師 in English — directly relevant
+
+| source | what the results say | read from |
+|---|---|---|
+| **Chan Magazine** (Chan Meditation Center, New York) | quarterly **since 1977**; **lectures by 聖嚴法師**, translations, retreat reports; recent issues as PDFs | chancenter.org |
+| **Dharma Drum Publications** (DDP) | his English books, plus Chan Magazine full text listed beside them | chancenter.org/chanctr/ddp |
+| English translation of the Complete Works | "steadily translating the rest of his writings into English" | chancenter.org |
+| commercial English editions | North Atlantic Books, Shambhala | publisher listings |
+
+**Decision this raises:** his New York lectures were given in Chinese and published in
+English through translators and editors. Is that his voice (tier A), or a translation
+of it (and if so, tier B with voice 聖嚴法師-in-translation)? Some of these talks may
+exist *only* in English.
+
+### 4.2 Canons and texts
+
+| region | source | what the results say |
+|---|---|---|
+| Japan | **SAT 大正新脩大藏經テキストデータベース** (U. Tokyo) | Taishō canon full text; links into the DDB; Digital Hôbôgirin (2021) |
+| Japan | 花園大学 国際禅学研究所 (IRIZ) | a Zen texts database is listed (open access) — **contents not confirmed** |
+| Korea | Digital Tripitaka Koreana (高麗大藏經研究所, since 1996; with Dongguk) | digital 高麗藏; **CBETA Online now links 高麗藏 page images (2024.R2)** |
+| Korea | 한국불교전서 (Dongguk) | 288 texts by 171 Korean monks and scholars, Silla to Joseon |
+| Tibetan + | **BDRC / BUDA** (Buddhist Digital Resource Center) | largest online archive of Tibetan texts; now also Pāli, Chinese, Sanskrit; open access |
+| Sanskrit | Digital Sanskrit Buddhist Canon (DSBC, University of the West) | free Sanskrit Buddhist canon, begun 2003 (Lewis Lancaster) |
+| Sanskrit | Mangalam Corpus | 446 lemmatised Buddhist Sanskrit texts, ~7.5 M words (Zenodo) |
+| Pāli | Chaṭṭha Saṅgāyana Tipiṭaka (Vipassana Research Institute) | **not found by the search**; known by name only — check |
+| China | 中華大藏經 (mainland) | **no online platform found** |
+
+### 4.3 Translations and reference
+
+| source | what the results say |
+|---|---|
+| **84000** | English translation of the Tibetan canon (Kangyur/Tengyur), planned to 2110 |
+| **BDK English Tripiṭaka** | English translation of selected Taishō texts, 108 volumes in the first series; many free PDFs |
+| **Digital Dictionary of Buddhism** (DDB, A. Charles Muller) | East Asian Buddhist terms, texts, persons; integrated with SAT |
+| **INBUDS** 印度学仏教学論文データベース (JAIBS) | Japanese scholarship on Indian and Buddhist studies, since 1984 |
+
+---
+
+## 5. For the owner to decide
 
 1. Tier (A/B/C) for each source above, or "out of scope".
 2. Whether to **partner with DILA** rather than re-build: they already produced the 2020
@@ -142,6 +183,7 @@ Two notes:
    and the authority databases.
 3. 《聖嚴法師年譜》 — in 全集, but not his voice.
 4. The 聖嚴法師數位典藏 manuscripts (§3): pursue, and with whom.
-5. Which reference works (authority DBs, dictionaries, bibliography) belong in scope —
+5. 聖嚴法師's English lectures and books (§4.1): his voice, or a translation of it?
+6. Which reference works (authority DBs, dictionaries, bibliography) belong in scope —
    they are not evidence of what anyone *said*, so they may need their own category
    rather than a tier.
