@@ -53,8 +53,9 @@ Not stated on the pages read. DILAbot: published by 東初出版社 `[2nd-hand: 
 
 The most direct **earlier master** for tracing: his teacher's writing on Chan, 般若心經,
 and modern Chinese Buddhist history. **師徒之間** documents the relationship itself.
-**人生雜誌** 1949–1962 — associated with 東初 (his founding role **to verify**) — may contain 聖嚴法師's own early
-writing (**to verify**); if so, tier A material outside 法鼓全集.
+**人生雜誌** 1949–1962 — associated with 東初 (his founding role **to verify**). **Confirmed to
+contain 聖嚴法師's own writing**: the digital-archive project scanned issues 1–289 for his
+articles `[site wiki.dila.edu.tw 2026-12-08]` — see [數位典藏](shengyen-digital-archive.md).
 
 ## Relations
 

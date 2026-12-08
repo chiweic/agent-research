@@ -43,6 +43,21 @@ The article describes **three parts** `[2nd-hand: 館刊 73]`:
   free books incl. English and 简体) · 法鼓全集 · 史料徵集 · 影音說法 (大法鼓) · 禪師身影.
 - The site's 著作繫年表 is based on 林其賢《聖嚴法師年譜》(2016) `[2nd-hand: 館刊 73]`.
 
+## Working rules (DILA wiki)
+
+The project's working rules are public on wiki.dila.edu.tw `[site 2026-12-08]`:
+- **Plan** (「聖嚴法師文物史料數位典藏與理念推廣研究計畫」): phase 1 (2013) — 書稿, 文稿, 講稿 and
+  doctrinal notes, **to be linked to 《法鼓全集》**; phase 2 (2014) — letters. Estimated
+  5,100 letters/diaries/manuscripts/directives, 300 certificates, 1,621 墨寶.
+- **Early-periodicals rule** (「聖嚴法師專案早期刊物掃描原則」, 2017): scan articles **by 聖嚴法師**
+  of historical value, **including** 「師父口述、OOO整理」; for books, **only articles not
+  collected in 《法鼓全集》**. **《人生雜誌》 issues 1–289 are scanned** for his articles
+  (from 290 on, 文化中心雜誌部 has electronic files).
+- Further pages: 人事時地標記作業, 著作年表建檔規範, 《七十年譜》 and 《八十年譜》 markup.
+
+**So there is tier-A writing outside 《法鼓全集》**, already identified and scanned —
+early 人生 articles and others — as images.
+
 ## How a passage is cited
 
 Internal item numbers (手稿編號) exist; nothing public. Not yet citable.

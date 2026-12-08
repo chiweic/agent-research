@@ -54,6 +54,23 @@ Compare our own index: agent-demo's `ddc` MCP documents **"214 books / 4,071 cha
 for `faguquanji`. That does not match 109 volumes — the two may count different units
 (works vs volumes), or our index may be another edition. **Unresolved.**
 
+## The TEI markup (DILA wiki)
+
+The 2020 edition is marked up in **TEI XML** by DILA; the manual is public:
+「《法鼓全集 2020 紀念版》標記手冊」 on wiki.dila.edu.tw (rev. 2024-12-05), simplified from an
+older 「法鼓全集 XML 標記手冊」 `[site wiki.dila.edu.tw 2026-12-08]`. From it:
+- `teiHeader` records title, sub-title, publisher 法鼓文化, date 2020, and **series position**
+  as `<biblScope unit="輯" n="5">` / `<biblScope unit="冊" n="8">`; combined volumes
+  (e.g. 05-08 = two books) get one header per book.
+- **`<byline>` records a talk's date and place**, e.g.
+  「（一九六七年四月十七日講於臺北市甲辰學佛粥會）」 (05-04 學佛知津 p.53).
+  That gives dating and spoken-vs-written **per piece** — exactly what tracing and the
+  `form` label need.
+- `<front>` holds epigraphs with their own `<byline>` — e.g. a quotation of 聖嚴法師 from a
+  newspaper interview, and a note that 李登輝 quoted it — mixed voices inside one volume.
+
+Search runs on **Elasticsearch behind a search API** `[2nd-hand: 館刊 73]`.
+
 ## How a passage is cited
 
 Volume code (e.g. `04-16`) + the site's 冊頁碼 (a 「顯示冊頁碼」 reading setting exists)
@@ -94,7 +111,8 @@ The centre of everything: tier A, form `original`, edition of record.
 
 1. Which edition and units is agent-demo's `ddc` index built from (214 / 4,071 vs 109)?
 2. Written authorisation from 法鼓山文教基金會 — exists already for agent-demo? needed anew?
-3. Is the XML available to DDM projects (DILA did the markup)?
+3. Is the TEI XML available to DDM projects? It exists, with a public markup manual — the
+   best possible tier-A source if it can be obtained (dated, placed, structured).
 4. Why is 07-13 untitled?
 5. Exact page/paragraph locator format.
 

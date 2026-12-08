@@ -22,8 +22,12 @@ Template: [`_template.md`](_template.md). Unvisited sources are listed in
 | [CBETA](cbeta.md) | B | none (agent-demo index: unknown release) | 2026-12-08 | CC BY-NC-SA 4.0 for the canon — **but 印順/太虛/呂澂/演培 are excluded**; XML P5 on GitHub |
 | [聖嚴法師數位典藏](shengyen-digital-archive.md) | A · original (manuscripts) | none | 2026-12-08 | 21,485 items / 35,670 images, **internal, images only** |
 | [東初老人](dongchu.md) | B (voice 東初) | none | 2026-12-08 | his teacher's 全集 + 人生雜誌 1949–62; site last updated 2008 |
+| [印順 (rights)](yinshun.md) | B (voice 印順, 太虛) | none | 2026-12-08 | rights holder 印順文教基金會 (Taiwan) ≠ Yin-Shun Foundation (US) |
+| [DILA authority](dila-authority.md) | reference | none | 2026-12-08 | person / place / time / catalogue IDs; API + open data |
+| [佛教藏經目錄](cbeta-jinglu.md) | reference | none | 2026-12-08 | canon catalogues; CC BY-NC-SA 3.0 TW |
+| [SAT](sat.md) | B (canon) | none | 2026-12-08 | Taishō text + page images; **no redistribution** |
 
 ## Visit queue
-1. 印順文教基金會 (rights holder for 印順 and 太虛)
-2. DILA databases: authority, 佛教藏經目錄, wiki.dila.edu.tw (TEI specs for 全集)
-3. SAT, BDRC and the rest of the inventory
+1. 印順文教基金會's own site (www.yinshun.org.tw, yinshun-edu.org.tw) — not yet allowlisted
+2. BDRC — www.bdrc.io redirects to bdrc.io, which reset the connection
+3. The rest of the inventory (DDB, INBUDS, Korea, Sanskrit, Pāli, 84000, BDK)
