@@ -3,7 +3,7 @@
 *Draft 2026-12-08, from owner decisions in discussion that day. Every rule here is a
 constraint on what the system may claim; any future design must implement them.*
 
-## 1. Three labels on every piece of evidence
+## 1. The labels on every piece of evidence
 
 They are separate on purpose. "Tier" must never be used to mean holding or voice — a word
 with two meanings has already cost the sibling project (`agent-demo`) a wrong dashboard
@@ -14,18 +14,45 @@ and an outage.
 | **tier** | how close is this to the master? | A · B · C |
 | **holding** | do we hold the full text? | `full_text` · `reference_only` |
 | **voice** | who is speaking? | 聖嚴法師 · DDM writer · sutra / śāstra · named other master · system synthesis · unknown |
+| **form** (tier A) | original, or derived from it? | `original` · `transcript` · `translation` (§2.1) |
 
 ## 2. Tiers (owner, 2026-12-08)
 
 | tier | meaning | collections | holding |
 |---|---|---|---|
-| **A** | **聖嚴法師 is the author or speaker** | `ddc` — 《法鼓全集》 | full text |
+| **A** | **from 聖嚴法師 himself — including derivatives** (§2.1) | `ddc` — 《法鼓全集》 | full text |
 | | | `media` — 影音開示 (his talks) | full text (transcripts) |
+| | | his works in translation — e.g. Chan Magazine, Dharma Drum Publications (English) | to acquire |
 | **B** | curated collections that are not his own work | `ddm` — DDM 新聞・雜誌・問答・心靈小品 | full text |
 | | | CBETA | full text |
 | | | 印順 collection (yinshun) | full text — **acquisition and rights to confirm** |
 | | | curated collections we can cite but do not hold (publisher editions, other institutions' databases) | reference only |
 | **C** | open web | anything else | snapshot / archive link |
+
+### 2.1 Tier A includes derivatives (owner, 2026-12-08)
+
+Tier A means **the source is 聖嚴法師 himself**, and that includes **derivatives**:
+translations into other languages, and his teaching as recorded and published through
+media (talks, transcripts, captions). A derivative's voice is 聖嚴法師.
+
+What keeps this honest is a fourth label, **form**, recorded on every tier-A item:
+
+| form | example | how a quote is labelled |
+|---|---|---|
+| `original` | 《法鼓全集》2020 Chinese text | 「聖嚴法師《X》：…」 |
+| `transcript` | 影音開示 captions / ASR | 「聖嚴法師開示（錄音逐字稿）：…」 + timestamp |
+| `translation` | Chan Magazine, DDP English books | 「聖嚴法師（英譯，譯者 Y）：…」 |
+
+Rules that follow:
+- A derivative establishes **what he taught**; its exact wording is the translator's or
+  editor's. Quotes carry the form label, never a bare 「聖嚴法師說」 on translated words.
+- Where a passage exists as `original`, the original is the citation of record and the
+  derivative is shown beside it. Where only a derivative exists (e.g. talks published
+  only in English), the derivative is the citation of record.
+- **Only derivatives published through his own or recognised channels** (DDM, 法鼓文化,
+  Chan Meditation Center / Dharma Drum Publications, and publishers of his authorised
+  editions) are tier A. Unofficial translations or transcripts found on the web stay
+  **tier C**.
 
 ### Edition of record (owner, 2026-12-08)
 **《法鼓全集》2020 edition is the golden edition.** Tier-A locators cite it (volume,
@@ -96,6 +123,7 @@ someone curates it. Track this per collection in §6, with the date and the basi
 |---|---|---|---|---|
 | 《法鼓全集》2020 (`ddc`) | A | full text | DDM | in service (MCP :8772); edition of index **to verify** |
 | 影音開示 (`media`) | A | full text (transcripts) | DDM | in service (MCP :8776) |
+| his English works (Chan Magazine, DDP books) | A (`translation`) | not held | CMC / DDP — **to confirm** | not acquired |
 | DDM materials (`ddm`) | B | full text | DDM | in service (MCP :8773) |
 | CBETA | B | full text | CBETA terms — **to confirm** (believed non-commercial) | running (MCP :8768); **locator re-ingest required** |
 | 印順 collection | B | full text | **to confirm** | not acquired |
@@ -108,5 +136,5 @@ someone curates it. Track this per collection in §6, with the date and the basi
 | S-1 | Rights basis for CBETA and the 印順 collection (§6) |
 | S-2 | Is a `reference_only` excerpt (short quotation) ever acceptable, and can a researcher bring their own licensed copy for private use? |
 | S-3 | May tier C appear in reports (labelled), or only as leads in the evidence explorer? |
-| S-4 | His works published outside 《法鼓全集》2020 — tier A, and how held? |
+| S-4 | ~~His works outside 《法鼓全集》2020~~ — **decided 2026-12-08: tier A, including translations and media derivatives (§2.1).** Remaining: acquire them, and define "recognised channel" precisely. |
 | S-5 | Does the `ddc` index match the 2020 edition's pagination? |

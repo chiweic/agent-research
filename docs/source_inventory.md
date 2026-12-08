@@ -145,7 +145,8 @@ Two notes:
 | English translation of the Complete Works | "steadily translating the rest of his writings into English" | chancenter.org |
 | commercial English editions | North Atlantic Books, Shambhala | publisher listings |
 
-**Decision this raises:** his New York lectures were given in Chinese and published in
+**Decided 2026-12-08:** tier A, form `translation` (`sources.md` §2.1). The question was:
+his New York lectures were given in Chinese and published in
 English through translators and editors. Is that his voice (tier A), or a translation
 of it (and if so, tier B with voice 聖嚴法師-in-translation)? Some of these talks may
 exist *only* in English.
@@ -183,7 +184,7 @@ exist *only* in English.
    and the authority databases.
 3. 《聖嚴法師年譜》 — in 全集, but not his voice.
 4. The 聖嚴法師數位典藏 manuscripts (§3): pursue, and with whom.
-5. 聖嚴法師's English lectures and books (§4.1): his voice, or a translation of it?
+5. ~~聖嚴法師's English lectures and books (§4.1)~~ — **decided 2026-12-08: tier A as derivatives** (`sources.md` §2.1).
 6. Which reference works (authority DBs, dictionaries, bibliography) belong in scope —
    they are not evidence of what anyone *said*, so they may need their own category
    rather than a tier.
