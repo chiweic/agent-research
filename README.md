@@ -9,6 +9,7 @@ and CBETA.
 1. [`docs/vision.md`](docs/vision.md) — missions, principles (draft)
 2. [`docs/sources.md`](docs/sources.md) — source tiers and evidence assessment (draft)
 3. [`docs/source_inventory.md`](docs/source_inventory.md) — known sources, unclassified
+4. [`docs/wiki/`](docs/wiki/README.md) — one page per visited source
 
 Current focus: **tracing (溯源)**. `docs/notes/` holds parked ideas, not decisions.
 

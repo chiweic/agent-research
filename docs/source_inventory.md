@@ -1,5 +1,8 @@
 # Source inventory — known sources, not yet classified
 
+> Sources that have been **visited** have a page in [`wiki/`](wiki/README.md), which supersedes
+> the entry here.
+
 *Compiled 2026-12-08. A list of what exists, for the owner to classify into tiers
 (`sources.md`). **No tier is assigned here** — the owner defines them. Facts are quoted
 from where they were read; nothing here was verified against the running services.*

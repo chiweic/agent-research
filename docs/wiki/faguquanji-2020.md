@@ -1,0 +1,104 @@
+---
+name: 法鼓全集2020紀念版
+url: https://ddc.shengyen.org/
+operator: 法鼓文化 (edition) · 法鼓文理學院 (digital edition)
+tier_proposed: A
+form: original
+holding: full_text   # via agent-demo's `ddc` MCP — edition of that index NOT verified
+rights: "本網站上之所有內容僅可供個人使用，個人使用以外之其他用途，在未取得法鼓山文教基金會書面授權同意之前，完全禁止。"
+access: [web, app]
+formats: []          # XML-marked internally (credits below); no download seen
+citation_scheme: "volume code NN-NN (輯-冊), e.g. 04-16; page display toggle 「顯示冊頁碼」"
+last_verified: 2026-12-08
+---
+
+# 法鼓全集2020紀念版 — Complete Works of Master Sheng Yen, 2020 Memorial Edition
+
+## What it is
+
+The edition of record for tier A (owner, 2026-12-08). An online reading and search site
+for the 2020 Memorial Edition. `[site 2026-12-08]`
+
+Credits shown on the site `[site 2026-12-08]`:
+- 專案負責人 釋果毅; 編輯執行 法鼓文化編輯部・李書儀
+- 數位版製作 執行單位 **法鼓文理學院**; 專案主持人 洪振洲
+- 介面設計 李志賢・謝承恩; 標記規範顧問 周邦信; XML 標記 鄭安邦・林佳慧
+- contact sysfpj@dila.edu.tw
+
+## Contents
+
+Ten groups, volume codes `NN-NN` `[site 2026-12-08]`:
+
+| 輯 | category | volumes |
+|---|---|---|
+| 1 | 教義論述類 | 01-01 … 01-06 (6) |
+| 2 | 佛教史類 | 02-01 … 02-03 (3) |
+| 3 | 文集類 | 03-01 … 03-11 (11) |
+| 4 | 禪修類 | 04-01 … 04-18 (18) — incl. 04-16 教默照禪, 04-17 教話頭禪 |
+| 5 | 佛教入門類 | 05-01 … 05-10, with 05-08-1 / 05-08-2 (11) — incl. 05-02 正信的佛教 |
+| 6 | 自傳、遊記類 | 06-01 … 06-16 (16) |
+| 7 | 經典釋義類 | 07-01 … 07-15 (15) — 心經, 金剛經, 維摩經, 無量壽經, 法華經 … |
+| 8 | 生活佛法類 | 08-01 … 08-16, with 08-04-1 / 08-04-2 (17) |
+| 9 | 理念願景類 | 09-01 … 09-12 (12) |
+| — | 相關著作 | 聖嚴法師年譜 |
+
+**109 volume entries in series 1–9** counted on the site, matching DILAbot's "109
+volumes written by Master Sheng Yen himself" `[2nd-hand: dilabot.dila.edu.tw/tools]`.
+
+- **07-13 is listed with no title** on the site `[site 2026-12-08]`.
+- **聖嚴法師年譜 sits under 相關著作** and is not his writing. The site's search offers
+  「搜尋全集(含年譜)」 — so a whole-collection search *includes* it by default.
+  Its voice is not 聖嚴法師 (`../sources.md`).
+
+Compare our own index: agent-demo's `ddc` MCP documents **"214 books / 4,071 chapters"**
+for `faguquanji`. That does not match 109 volumes — the two may count different units
+(works vs volumes), or our index may be another edition. **Unresolved.**
+
+## How a passage is cited
+
+Volume code (e.g. `04-16`) + the site's 冊頁碼 (a 「顯示冊頁碼」 reading setting exists)
+`[site 2026-12-08]`. The exact page/paragraph locator format has not been inspected yet.
+
+## Access
+
+Web reader with full-text search (scope: one book, whole collection incl. 年譜, or a
+custom selection); iOS and Android apps (`tw.edu.dila.fgqj`); a mobile guide PDF.
+No API or bulk download seen `[site 2026-12-08]`. Also links to the older
+**2005 網路版** (old.ddc.shengyen.org), a 著作年表 (shengyen.org/bio-booklist.php), and
+**問問聖嚴師父** (ask.shengyen.org) `[site 2026-12-08]`.
+
+## Rights
+
+`[site 2026-12-08]`, 版權聲明, quoted:
+
+> 一、本網站上所有內容（包括文字、圖片、音樂、動畫、檔案、設計），均受到中華民國著作權法及國際著作權法的保障，均屬法鼓山文教基金會所有。
+> 二、本網站上之所有內容僅可供個人使用，個人使用以外之其他用途，在未取得法鼓山文教基金會書面授權同意之前，完全禁止。…
+> 三、如希望轉載本網站內容，請洽詢法鼓文化，以取得適當授權。
+
+**Consequence:** holding this text for the research site needs **written authorisation
+from 法鼓山文教基金會**. Whether agent-demo's existing index already rests on such an
+authorisation is not recorded — confirm before relying on it here.
+
+## Relevance to our missions
+
+The centre of everything: tier A, form `original`, edition of record.
+
+## Relations
+
+- Digital edition produced by **法鼓文理學院 (DILA)** — also indexed by DILAbot.
+- Translated in part into English → [Dharma Drum Publications](dharma-drum-publications.md)
+  (e.g. 05-02 正信的佛教 ↔ *Orthodox Chinese Buddhism*).
+- Predecessor: 2005 網路版. Re-edition: shengyen.org freebooks (`wisbook` in agent-demo).
+
+## Open questions
+
+1. Which edition and units is agent-demo's `ddc` index built from (214 / 4,071 vs 109)?
+2. Written authorisation from 法鼓山文教基金會 — exists already for agent-demo? needed anew?
+3. Is the XML available to DDM projects (DILA did the markup)?
+4. Why is 07-13 untitled?
+5. Exact page/paragraph locator format.
+
+## Visit log
+| date | what was read | what changed |
+|---|---|---|
+| 2026-12-08 | home page: catalogue, credits, 版權聲明, links | page created |
