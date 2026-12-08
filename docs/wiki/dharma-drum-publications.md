@@ -40,7 +40,7 @@ Three kinds, which matter for `form` and citation of record (`../sources.md` §2
 - **Translation of a 全集 work** — *Orthodox Chinese Buddhism* = 05-02 正信的佛教
   (the page calls it "This English translation"). The Chinese original is the citation
   of record.
-- **Edited from English-taught retreat talks** — *Shattering the Great Doubt* ("based on
+- **Edited from retreat talks** — *Shattering the Great Doubt* ("based on
   talks he gave during a series of huatou retreats"). May have no Chinese original.
 - **Anthology** — *Attaining the Way* includes texts by Xuyun, Jiexian and Boshan (as the page names them) as well as
   his own; **mixed voices**.
