@@ -43,3 +43,4 @@ for Tibetan parallels, a cross-tradition comparison that no mission requires yet
 | date | what was read | what changed |
 |---|---|---|
 | 2026-12-08 | bdrc.io/about-us | page created |
+| 2026-12-08 | /terms-and-conditions/ (guessed URL) | 404 — terms still not found |

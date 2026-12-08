@@ -125,7 +125,7 @@ source for tracing.
 | 阿含經南北傳對讀 (agama.buddhason.org) | 莊春江's parallel reading of the Āgamas with the Pāli Nikāyas (長/中/增支/相應), plus his 《阿含經隨身剪輯》 and 《阿含經故事選》; **owner already aware** | articles citing it; the site itself was not read |
 | SAT 大正新脩大藏經テキストデータベース (21dzk.l.u-tokyo.ac.jp/SAT) | Taishō canon full text, University of Tokyo; integrates the DDB | the SAT site |
 | Digital Dictionary of Buddhism (DDB, A. Charles Muller) | terms, texts, temples, schools, persons in East Asian canonical sources | library listings; Muller's paper |
-| 臺大佛學數位圖書館暨博物館 (buddhism.lib.ntu.edu.tw) | besides the bibliography (§2.5): full-text PDFs of many articles, a 佛學原典 section (Chinese, Sanskrit, Tibetan, Pāli, Manchu), dictionaries | the site's own pages |
+| 臺大佛學數位圖書館暨博物館 (buddhism.lib.ntu.edu.tw → now dlbs.liberal.ntu.edu.tw; wiki: `wiki/ntu-dlbs.md`) | besides the bibliography (§2.5): full-text PDFs of many articles, a 佛學原典 section (Chinese, Sanskrit, Tibetan, Pāli, Manchu), dictionaries | the site's own pages |
 | 台灣佛教文獻數位資料庫 | Taiwanese Buddhist historical documents since Ming–Qing | a 2002 project description — **current status unknown** |
 | 數字敦煌 / IDP 國際敦煌項目 | Dunhuang manuscripts and images | an article on Dunhuang resources |
 

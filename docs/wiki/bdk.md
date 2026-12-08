@@ -18,8 +18,18 @@ BDK America publishes "The English Tripitaka", a series translating texts of the
 canon. The home page says "Most Publications Free as PDFs" `[site 2026-12-08]`. It also
 runs the Toshi award; the 2026 winner is Prof. Jessica X. Zu `[site 2026-12-08]`.
 
-## Contents
-The title list is at https://www.bdkamerica.org/tripitaka-list/, which has not been read.
+## Contents `[site tripitaka-list 2026-12-08]`
+The title list has about 85 entries, listed by short title with no Taishō numbers on the
+list page. Chan and Zen titles relevant to 聖嚴法師 include:
+- Platform Sutra of the Sixth Patriarch
+- Blue Cliff Record
+- Three Chan Classics
+- Zen Texts
+- Baizhang Zen Monastic Regulations
+- Awakening of Faith
+- Śūraṅgama Samādhi Sutra
+- Vimalakīrti Sutra and its commentary
+- Brahmā's Net Sutra
 
 ## Rights
 Not yet read. A free PDF is not a licence.
@@ -30,10 +40,11 @@ English-reading researchers and for comparing with his own translated works (tie
 translation).
 
 ## Open questions
-1. Read tripitaka-list: which Taishō numbers are covered?
+1. Map each title to its Taishō number. The list page does not give them; the product pages may.
 2. Terms for the PDFs.
 
 ## Visit log
 | date | what was read | what changed |
 |---|---|---|
 | 2026-12-08 | home | page created |
+| 2026-12-08 | tripitaka-list | ~85 titles; Chan/Zen titles noted |
