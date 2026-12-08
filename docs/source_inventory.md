@@ -84,8 +84,9 @@ the rest are separately indexed collections.
 | 李志夫教授特輯 (134 writings) | 李志夫 | chibs.edu.tw | 中華佛學研究所 (2006) |
 | 賢度法師華嚴著作集 (17 works) | 賢度 | hsiendu.dila.edu.tw | DILA edition; copyright 華嚴蓮社 |
 
-Note for the owner: **印順's collection is CBETA `Y`** — the "yinshun collection" in
-`sources.md` may need no separate acquisition; it comes with CBETA, under CBETA's terms.
+Note for the owner: **印順's collection is CBETA `Y`** — but **corrected 2026-12-08** after
+reading CBETA's own copyright page: `Y`, `TX`, `LC` and `YP` are *excluded* from CBETA's CC
+licence and need their copyright holders' permission (see [wiki/cbeta.md](wiki/cbeta.md)).
 **東初老人 is 聖嚴法師's own teacher** — his works are the most direct "earlier master"
 source for tracing.
 

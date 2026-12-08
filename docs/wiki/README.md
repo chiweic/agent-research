@@ -19,10 +19,11 @@ Template: [`_template.md`](_template.md). Unvisited sources are listed in
 | [法鼓全集2020紀念版](faguquanji-2020.md) | A · original | full text (index edition unverified) | 2026-12-08 | 109 volumes + 年譜; DILA built it; **personal use only without written authorisation** |
 | [Chan Magazine](chan-magazine.md) | A · translation (his lectures) | none | 2026-12-08 | 2004–2025 online; **1978–2001 missing** |
 | [Dharma Drum Publications](dharma-drum-publications.md) | A · translation | none | 2026-12-08 | 17 English titles (2008 list); translations, retreat talks, anthologies |
-| [CBETA](cbeta.md) | B | none (agent-demo index: unknown version) | **not visited** | contains 印順 `Y`, 太虛 `TX`, 呂澂 `LC`, 演培 `YP` |
+| [CBETA](cbeta.md) | B | none (agent-demo index: unknown release) | 2026-12-08 | CC BY-NC-SA 4.0 for the canon — **but 印順/太虛/呂澂/演培 are excluded**; XML P5 on GitHub |
+| [聖嚴法師數位典藏](shengyen-digital-archive.md) | A · original (manuscripts) | none | 2026-12-08 | 21,485 items / 35,670 images, **internal, images only** |
+| [東初老人](dongchu.md) | B (voice 東初) | none | 2026-12-08 | his teacher's 全集 + 人生雜誌 1949–62; site last updated 2008 |
 
 ## Visit queue
-1. CBETA (needs `cbeta.org` on the network allowlist)
-2. 聖嚴法師數位典藏專案 — find who runs it
-3. 東初老人全集 (dongchu.dila.edu.tw)
-4. then DILA databases, SAT, BDRC and the rest of the inventory
+1. 印順文教基金會 (rights holder for 印順 and 太虛)
+2. DILA databases: authority, 佛教藏經目錄, wiki.dila.edu.tw (TEI specs for 全集)
+3. SAT, BDRC and the rest of the inventory

@@ -125,8 +125,8 @@ someone curates it. Track this per collection in §6, with the date and the basi
 | 影音開示 (`media`) | A | full text (transcripts) | DDM | in service (MCP :8776) |
 | his English works (Chan Magazine, DDP books) | A (`translation`) | not held | CMC / DDP — **to confirm** | not acquired |
 | DDM materials (`ddm`) | B | full text | DDM | in service (MCP :8773) |
-| CBETA | B | full text | CBETA terms — **to confirm** (believed non-commercial) | running (MCP :8768); **locator re-ingest required** |
-| 印順 collection | B | full text | **to confirm** | not acquired |
+| CBETA (canon, 類別 A) | B | full text | **CC BY-NC-SA 4.0**, non-commercial, version info attached ([wiki](wiki/cbeta.md)) | running (MCP :8768); **locator re-ingest required** |
+| 印順 collection (CBETA `Y`) | B | full text | **NOT under CBETA's CC licence** — permission from 印順文教基金會 ([wiki](wiki/cbeta.md)) | not acquired |
 | open web | C | snapshot | n/a | not built |
 
 ## 7. Open
