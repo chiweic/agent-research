@@ -5,7 +5,9 @@ Guidance for Claude Code in this repository.
 ## What this is
 research.shengyen.org — a research workbench for senior practitioners and researchers
 (cited reports, evidence explorer) over the Dharma Drum Mountain corpus + CBETA.
-Design of record: `docs/design.md`. The product name is NOT decided; do not invent one.
+Read `docs/vision.md` (missions, current focus: tracing) and `docs/sources.md` (source
+tiers, evidence rules). There is no system design yet — `docs/notes/` holds parked ideas,
+not decisions. The product name is NOT decided; do not invent one.
 
 ## Boundary with ask.shengyen.org
 `chiweic/agent-demo` serves the public site (問問聖嚴師父). **Nothing done here may change
