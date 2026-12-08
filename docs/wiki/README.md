@@ -22,12 +22,22 @@ Template: [`_template.md`](_template.md). Unvisited sources are listed in
 | [CBETA](cbeta.md) | B | none (agent-demo index: unknown release) | 2026-12-08 | CC BY-NC-SA 4.0 for the canon — **but 印順/太虛/呂澂/演培 are excluded**; XML P5 on GitHub |
 | [聖嚴法師數位典藏](shengyen-digital-archive.md) | A · original (manuscripts) | none | 2026-12-08 | 21,485 items / 35,670 images, **internal, images only** |
 | [東初老人](dongchu.md) | B (voice 東初) | none | 2026-12-08 | his teacher's 全集 + 人生雜誌 1949–62; site last updated 2008 |
-| [印順 (rights)](yinshun.md) | B (voice 印順, 太虛) | none | 2026-12-08 | rights holder 印順文教基金會 (Taiwan) ≠ Yin-Shun Foundation (US) |
+| [印順 (rights)](yinshun.md) | B (voice 印順, 太虛) | none | 2026-12-08 | rights holder 印順文教基金會 (Taiwan) ≠ Yin-Shun Foundation (US); Ver.5.0 zips downloadable, **no rights statement found** |
 | [DILA authority](dila-authority.md) | reference | none | 2026-12-08 | person / place / time / catalogue IDs; API + open data |
 | [佛教藏經目錄](cbeta-jinglu.md) | reference | none | 2026-12-08 | canon catalogues; CC BY-NC-SA 3.0 TW |
 | [SAT](sat.md) | B (canon) | none | 2026-12-08 | Taishō text + page images; **no redistribution** |
+| [BDK English Tripiṭaka](bdk.md) | B | none | 2026-12-08 | English translations of Taishō texts; most free as PDF; terms unread |
+| [VRI Tipiṭaka](vri-tipitaka.md) | B | none | 2026-12-08 | Pāli canon; "encourage … academic, personal, and monastic research" |
+| [DSBC](dsbc.md) | B | none | 2026-12-08 | Sanskrit texts; rights vary per text source |
+| [84000](84000.md) | B | none | 2026-12-08 | English Tibetan canon; licence unread |
+| [BDRC](bdrc.md) | B | none | 2026-12-08 | Tibetan-centred digital library; only about-us read |
+| [INBUDS](inbuds.md) | reference | none | 2026-12-08 | Japanese bibliography of Buddhist studies; search host not allowlisted |
 
 ## Visit queue
-1. 印順文教基金會's own site (www.yinshun.org.tw, yinshun-edu.org.tw) — not yet allowlisted
-2. BDRC — www.bdrc.io redirects to bdrc.io, which reset the connection
-3. The rest of the inventory (DDB, INBUDS, Korea, Sanskrit, Pāli, 84000, BDK)
+1. **Not reachable 2026-12-08:** kabc.dongguk.edu (Korean canon): the site's TLS certificate
+   chain is incomplete, and we do not bypass TLS. www.buddhism-dict.net (DDB): connection
+   reset.
+2. Second visits for the rights pages left unread: BDK tripitaka-list, 84000 licence,
+   BDRC terms, INBUDS 使用條款 (needs `tripitaka.l.u-tokyo.ac.jp`).
+3. Inventory items not yet visited: agama.buddhason.org, NTU bibliography, Dunhuang,
+   Mangalam, IRIZ.
