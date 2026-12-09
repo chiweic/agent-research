@@ -29,7 +29,7 @@ Template: [`_template.md`](_template.md). Unvisited sources are listed in
 | [BDK English Tripiṭaka](bdk.md) | B | none | 2026-12-08 | ~85 English translations incl. Platform Sutra, Blue Cliff Record; most free as PDF; terms unread |
 | [VRI Tipiṭaka](vri-tipitaka.md) | B | none | 2026-12-08 | Pāli canon; "encourage … academic, personal, and monastic research" |
 | [DSBC](dsbc.md) | B | none | 2026-12-08 | Sanskrit texts; rights vary per text source |
-| [84000](84000.md) | B | none | 2026-12-08 | English Tibetan canon; licence unread |
+| [84000](84000.md) | B | none | 2026-12-08 | English Tibetan canon, >50% of Kangyur; **CC BY-NC-ND 4.0, excerpts need permission**; glossaries CC BY |
 | [BDRC](bdrc.md) | B | none | 2026-12-08 | Tibetan-centred digital library; only about-us read |
 | [INBUDS](inbuds.md) | reference | none | 2026-12-08 | 日本印度学仏教学会's article DB; **academic use only**; moved to asvin.dhii.jp |
 | [臺大佛學數位圖書館](ntu-dlbs.md) | reference | none | 2026-12-08 | 520,400 records / 162,241 full texts; personal non-commercial; moved to dlbs.liberal.ntu.edu.tw |
