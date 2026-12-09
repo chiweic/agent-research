@@ -116,6 +116,16 @@ source for tracing.
 - **Bibliography:** NTU Digital Library of Buddhist Studies (臺大佛學數位圖書館) —
   modern scholarship records; queried live, no copy kept.
 
+
+### 2.6 Added 2026-12-09 — masters found by the 全集 sample
+
+Both are named in 5 of 201 sampled chapters (`findings/quanji-references-2026-12-09.md`).
+
+| master | where | note |
+|---|---|---|
+| 弘一 (1880–1942) | **CBETA collection G**: 35 律學 works, about 324k characters | his 律學 shaped 聖嚴法師's vinaya writing; wiki: [hongyi](wiki/hongyi.md) |
+| 虛雲 (d. 1959) | **print only**: 年譜法彙 (岑學呂 ed.), 全集 (淨慧 ed.) | cited for sayings and 年譜 anecdotes; wiki: [xuyun](wiki/xuyun.md) |
+
 ---
 
 ## 3. Found by web search (2026-12-08) — second-hand, verify each

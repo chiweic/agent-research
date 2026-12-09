@@ -71,8 +71,8 @@ Chapters naming each (of 201), with substring false positives removed for 東初
 | 智者 / 智顗 | 8 | CBETA |
 | 蕅益 / 智旭 | 8 | CBETA (嘉興藏 J / X) |
 | 蓮池 / 袾宏 | 7 | CBETA |
-| 弘一 | 6 | — not in our inventory |
-| 虛雲 | 5 | — not in our inventory |
+| 弘一 | 5 (one false positive, 「弘一乘法」, removed) | CBETA G, 35 律學 works ([wiki](../wiki/hongyi.md)) |
+| 虛雲 | 5 | print only ([wiki](../wiki/xuyun.md)) |
 | 白聖, 成一, 星雲 | 5 / 5 / 6 | contemporaries; mostly events (輯 03, 06), not doctrine |
 
 ### 4. Other things he cites
@@ -100,7 +100,7 @@ A tracing tool will be used mostly on 01, 02, 04 and 07.
    太虛, the two most-named modern masters after his own teacher.
 3. **東初** is the third most-named master and the source of 人生. The [dongchu](../wiki/dongchu.md)
    page deserves a second visit.
-4. **Two masters are missing from the inventory: 弘一 and 虛雲.**
+4. ~~Two masters missing from the inventory: 弘一 and 虛雲~~ — added 2026-12-09.
 5. **Sources with low priority for tracing**, kept as researcher extensions:
    - Pāli: VRI, SuttaCentral, 莊春江;
    - Sanskrit: DSBC, GRETIL, Mangalam;

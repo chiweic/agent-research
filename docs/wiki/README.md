@@ -45,6 +45,8 @@ Template: [`_template.md`](_template.md). Unvisited sources are listed in
 | [DILAbot dictionaries](dilabot-dictionaries.md) | reference | none | 2026-12-09 | 23 dictionaries, 1,836,406 entries |
 | [法鼓山全球資訊網](ddm-web.md) | B (owner) | full text (agent-demo `ddm`) | 2026-12-09 | origin of news / 心靈小品 / 法鼓雜誌 (issues 304–444 seen); personal non-commercial only |
 | [七葉佛教書舍 book853](book853.md) | C | none (`book853` server stopped) | 2026-12-09 | likely what `book853` indexed; **unreachable** |
+| [弘一](hongyi.md) | B (voice 弘一) | none | 2026-12-09 | **35 律學 works in CBETA G** (CC, inferred); 全集 (10 vols) not online |
+| [虛雲](xuyun.md) | B (voice 虛雲) | none | 2026-12-09 | **print only**, nothing in CBETA; 年譜 reliability questioned |
 
 ## Visit queue
 
@@ -66,6 +68,7 @@ Every inventory entry now has a page, or is listed here as unreachable (checked 
    | book853.com | connection reset |
    | 法鼓文理學院 library (lib./library.dila.edu.tw) | 502 from the proxy; the host may not exist |
    | 法鼓文化 (www.ddc.com.tw) | Cloudflare bot challenge |
+   | 弘一大師紀念學會 (www.hongyi.org.tw) | self-signed TLS certificate |
    | GitHub (cbeta_gaiji, SuttaCentral bilara-data) | 403 through this network |
 
 2. **No current site found:** 台灣佛教文獻數位資料庫. Only a 2002 project description
