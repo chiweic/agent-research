@@ -103,3 +103,4 @@ the source for 印順/太虛/呂澂/演培 voices.
 |---|---|---|
 | 2026-12-08 | (blocked: cbeta.org not allowlisted) | page created from second-hand sources |
 | 2026-12-08 | home page, 版權宣告, downloads | operator, release, access, **rights by class** — corrects 印順 assumption |
+| 2026-12-09 | github.com/cbeta-org/cbeta_gaiji | 403 through this network; gaiji details remain 2nd-hand (DILAbot: ~32,000 characters) |

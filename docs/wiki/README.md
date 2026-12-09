@@ -34,20 +34,44 @@ Template: [`_template.md`](_template.md). Unvisited sources are listed in
 | [INBUDS](inbuds.md) | reference | none | 2026-12-08 | 日本印度学仏教学会's article DB; **academic use only**; moved to asvin.dhii.jp |
 | [臺大佛學數位圖書館](ntu-dlbs.md) | reference | none | 2026-12-08 | 520,400 records / 162,241 full texts; personal non-commercial; moved to dlbs.liberal.ntu.edu.tw |
 | [莊春江讀經站](agama-buddhason.md) | B (voice 莊春江) | none | 2026-12-08 | 阿含 ↔ Nikāya parallels per sutra, with 正聞本 numbering; no rights statement |
+| [華嚴蓮社 collections](huayen-lotus-society.md) | B (voices 南亭, 成一, 賢度) | none | 2026-12-09 | 南亭 13 vols, 成一 ~44 works, 賢度; DILA-built; © 華嚴蓮社, no licence stated |
+| [西蓮淨苑 collections](seeland.md) | B (voices 道安, 智諭) | none | 2026-12-09 | **unreachable (outdated TLS)**; from DILAbot |
+| [中華佛學研究所](chibs.md) | B | none | 2026-12-09 | 聖嚴法師's institute; 李志夫特輯 (134 writings) not located |
+| [DILA text databases](dila-text-databases.md) | B | none | 2026-12-09 | 瑜伽師地論 · 法華經 (both CC BY-SA 4.0) · 唯識 · 別譯雜阿含 — aligned translations + commentaries |
+| [SuttaCentral](suttacentral.md) | B | none | 2026-12-09 | Pāli root text public domain (2nd-hand); site is an SPA |
+| [GRETIL](gretil.md) | B | none | 2026-12-09 | Sanskrit/Pāli e-texts; terms per source file |
+| [Bibliotheca Polyglotta](polyglotta.md) | B | none | 2026-12-09 | moved; **new host 403**; from DILAbot |
+| [Dharmamitra](dharmamitra.md) | C | none | 2026-12-09 | machine alignment / translation — leads only |
+| [DILAbot dictionaries](dilabot-dictionaries.md) | reference | none | 2026-12-09 | 23 dictionaries, 1,836,406 entries |
+| [法鼓山全球資訊網](ddm-web.md) | B (owner) | full text (agent-demo `ddm`) | 2026-12-09 | origin of news / 心靈小品 / 法鼓雜誌 (issues 304–444 seen); personal non-commercial only |
+| [七葉佛教書舍 book853](book853.md) | C | none (`book853` server stopped) | 2026-12-09 | likely what `book853` indexed; **unreachable** |
 
 ## Visit queue
-1. **Not reachable from this environment (2026-12-08)** — the sites refuse us or fail TLS.
-   We do not work around TLS errors or bot challenges.
+
+Every inventory entry now has a page, or is listed here as unreachable (checked 2026-12-09).
+
+1. **Not reachable from this environment.** We do not work around TLS errors or bot
+   challenges.
 
    | source | failure |
    |---|---|
    | Korean canon (kabc.dongguk.edu) | the site's TLS certificate chain is incomplete |
    | DDB (www.buddhism-dict.net) | connection reset, then DNS failure |
    | IDP 國際敦煌項目 (idp.bl.uk) | Cloudflare bot challenge |
-   | Mangalam corpus (zenodo.org) | 403 "unusual traffic from your network" |
+   | Mangalam corpus (zenodo.org) | 403 "unusual traffic" |
    | IRIZ 花園大学 (iriz.hanazono.ac.jp) | the site's certificate chain includes a self-signed certificate |
+   | 道安 / 智諭 (\*.seeland.org.tw) | outdated TLS only |
+   | Bibliotheca Polyglotta (polyglotta.uio.no) | 403 |
+   | Digital Tripitaka Koreana (kb.sutra.re.kr) | connection reset |
+   | book853.com | connection reset |
+   | 法鼓文理學院 library (lib./library.dila.edu.tw) | 502 from the proxy; the host may not exist |
+   | 法鼓文化 (www.ddc.com.tw) | Cloudflare bot challenge |
+   | GitHub (cbeta_gaiji, SuttaCentral bilara-data) | 403 through this network |
 
-   These need reading from an ordinary browser, or a page written from `[2nd-hand]` sources.
-2. Rights pages still not found: 84000, BDRC (guessed URLs returned 404), BDK PDF terms.
-3. The inventory is otherwise visited. Next would be second visits that go deeper:
-   CBETA's parallel data, and the 聖嚴法師 records in NTU and INBUDS.
+2. **No current site found:** 台灣佛教文獻數位資料庫. Only a 2002 project description
+   (杜正民) exists. It is likely folded into NTU's 臺灣佛教史料庫, unverified.
+   中華大藏經 has no online platform.
+3. **Out of scope for a visit:** the commercial English publishers (North Atlantic,
+   Shambhala). Catalogue only.
+4. **Rights pages still missing:** BDRC terms, BDK PDF terms, VMTD, BZA source files,
+   SuttaCentral translations.

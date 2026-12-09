@@ -9,7 +9,7 @@ rights: "法鼓山版權所有 Copyright 2014/2025 All Rights Reserved. — no u
 access: [web]         # public site; most of the archive is internal
 formats: [TIFF images]   # archive masters, per the article — not transcriptions
 citation_scheme: ""   # internal item numbers (手稿編號) — not public
-last_verified: 2026-12-08
+last_verified: 2026-12-09
 ---
 
 # 法鼓山聖嚴法師數位典藏 — Master Sheng Yen Digital Archive
@@ -85,7 +85,22 @@ project of its own. **A long-term source, not a near-term one.**
 
 - Same people as [法鼓全集2020](faguquanji-2020.md) (洪振洲, 謝承恩; contact sysfpj@dila.edu.tw).
 - 跨時空著作閱讀 = the 智慧隨身書 free books — likely the `wisbook` source in agent-demo's `ddc`.
-- 影音說法 = 大法鼓 programmes — overlaps agent-demo's `media` (`video_ddmtv01`).
+- 影音說法 `[site video.php 2026-12-09]` has three parts:
+  - two YouTube channels: **聖嚴法師大法鼓** (@DDMTV01) and **聖嚴法師經典講座** (@DDMTV02);
+  - five audio series: **經典學院 · 新手篇 · 安心篇 · 生活篇 · 禪修篇**;
+  - 聖嚴法師佛曲及梵唄.
+
+  These are agent-demo's `media` sources: `video_ddmtv01`, `video_ddmtv02` and `audio`
+  ("6 series"; the sixth is probably 佛曲及梵唄, unconfirmed).
+- YouTube channel headers `[site youtube.com 2026-12-09]`:
+  - @DDMTV01: 「160K subscribers」, 「2.1K videos」. agent-demo indexes 1,260 of them.
+  - @DDMTV02: subscriber and video figures not cleanly readable. agent-demo indexes 165.
+
+  Channel content is © 法鼓山. YouTube's terms govern access, and there is no
+  download licence.
+- 智慧隨身書 categories `[site books-grid.php 2026-12-09]`: 簡介小傳, 學佛入門, 生活實用,
+  心靈成長, 智慧對話, 精進禪修, 智慧語錄, 無盡身教, 心的對談, 法鼓法音, 英文流通, 简体中文.
+  Each book is a PDF. The footer reads 「法鼓山版權所有 Copyright 2014」.
 - Links to 佛學規範資料庫, 佛教藏經目錄數位資料庫, CBETA.
 
 ## Open questions
@@ -99,3 +114,4 @@ project of its own. **A long-term source, not a near-term one.**
 | date | what was read | what changed |
 |---|---|---|
 | 2026-12-08 | shengyen.org: home, about, books, video, 史料徵集, links; article 館刊 73 (PDF) | page created |
+| 2026-12-09 | home.php, books-grid.php, video.php, YouTube @DDMTV01/@DDMTV02 | media + wisbook sources mapped to agent-demo |
