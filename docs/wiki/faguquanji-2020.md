@@ -52,7 +52,27 @@ volumes written by Master Sheng Yen himself" `[2nd-hand: dilabot.dila.edu.tw/too
 
 Compare our own index: agent-demo's `ddc` MCP documents **"214 books / 4,071 chapters"**
 for `faguquanji`. That does not match 109 volumes — the two may count different units
-(works vs volumes), or our index may be another edition. **Unresolved.**
+(works vs volumes), or our index may be another edition.
+
+**Checked 2026-12-09 against the site's own table of contents** (`js/init_list.js` and
+`js/m_json.js`, which the reader loads) `[site 2026-12-09]`:
+- The 2020 edition has **3,971 chapter files** (`NN-NN-NNN`) in **107 volumes** of series
+  01–09, plus 00 (front matter, 8 files) and 11 (相關著作, 92 files).
+- Per series: 00: 8 · 01: 75 · 02: 44 · 03: 456 · 04: 682 · 05: 299 · 06: 852 · 07: 414 ·
+  08: 644 · 09: 405 · 11: 92.
+- **agent-demo's codes are 2020 codes.** The two codes its docs cite both resolve to 2020
+  files with matching content: `07-11-033` →
+  「《阿含經》中的七覺支修持及其功用」 (in 07-11《三十七道品講記》), and `08-10-078` →
+  「接受同性戀兒子」. Its citations link to `ddc.shengyen.org/?doc=…&page=…`, the 2020
+  reader.
+- **The counts still differ:** 4,071 indexed chapters against 3,971, which is 100 more.
+  214 "books" is almost exactly 2 × 107 volumes, which suggests a counting artefact, such
+  as each volume listed twice or 書 counted separately from 冊. It does not suggest a
+  different edition.
+
+**Status: edition = 2020 (very likely). Counts unexplained.** Settling it needs the index
+itself, on the host: compare the distinct `NN-NN-NNN` codes in `data/section_index.jsonl`
+with the 3,971 above, and look at what `list_ddc_books` returns for one volume.
 
 ## The TEI markup (DILA wiki)
 
@@ -109,7 +129,7 @@ The centre of everything: tier A, form `original`, edition of record.
 
 ## Open questions
 
-1. Which edition and units is agent-demo's `ddc` index built from (214 / 4,071 vs 109)?
+1. ~~Which edition~~ — 2020 codes confirmed (2026-12-09). Still open: why 4,071 chapters / 214 books vs 3,971 / 107. Run the check on the host.
 2. Written authorisation from 法鼓山文教基金會 — exists already for agent-demo? needed anew?
 3. Is the TEI XML available to DDM projects? It exists, with a public markup manual — the
    best possible tier-A source if it can be obtained (dated, placed, structured).
@@ -120,3 +140,4 @@ The centre of everything: tier A, form `original`, edition of record.
 | date | what was read | what changed |
 |---|---|---|
 | 2026-12-08 | home page: catalogue, credits, 版權聲明, links | page created |
+| 2026-12-09 | js/init_list.js, js/m_json.js (the reader's TOC) | 3,971 chapters / 107 vols counted; agent-demo codes resolve to 2020 files |
