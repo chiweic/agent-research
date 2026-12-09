@@ -28,7 +28,7 @@ need it.
 | signal | chapters (of 201) |
 |---|---|
 | any 《title》 in the text | **131 (65%)** |
-| a canonical work named (sutra, śāstra, vinaya, Chinese exegesis, Chan records, histories) | ≈ 100 (≈ 50%) |
+| a canonical work named (sutra, śāstra, vinaya, Chinese exegesis, Chan records, histories) | 91 (45%) |
 | quotation markers (云「…」, 說：「…」 …) | 87 (43%), 468 markers |
 | any editor footnote | 45 (22%) |
 | an editor footnote with a **canonical locator** | **27 (13%)** |
@@ -47,7 +47,7 @@ tracing job is therefore **finding the passage he means**, not following a footn
   - 金剛經 59/16
   - 楞嚴經 31/17
   - 華嚴經 35/12
-  - 六祖壇經 27/12 (32/14 counting 壇經)
+  - 六祖壇經 27/12 (32 mentions in up to 14 chapters counting 壇經)
   - 心經 13/8
   - 大智度論 12/9
   - 維摩經 21/6
